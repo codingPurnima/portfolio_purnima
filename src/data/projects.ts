@@ -154,4 +154,37 @@ export const projects: Project[] = [
       {src: "/projects/docappoint/PatientProfile.jpeg", alt: "DocAppoint patient profile with their booked, cancelled or completed appointments"}
     ],
   },
+  {
+    id: "ai-artisan",
+    title: "AI Artisan Digital Business Manager & Discovery Platform",
+    tagline: "AI‑driven platform enabling traditional artisans to digitize catalogs, manage products, and reach customers.",
+    category: "Full-Stack Web & Mobile",
+    status: "Active",
+    stack: {
+      frontend: ["Flutter", "Flutter Web"],
+      backend: ["FastAPI (Python)"],
+      database: ["Supabase (PostgreSQL)"],
+      authOrTools: ["Gemini API", "Cloudinary AI image enhancement", "Supabase Auth"],
+    },
+    overview:
+      "A comprehensive digital solution that empowers artisans to create AI‑generated product descriptions, enhance images, and manage inventory via voice assistants, while offering a marketplace for customers to discover artisan products.",
+    implementedFeatures: [
+      "AI‑generated product descriptions and catalog content",
+      "AI‑powered image enhancement using Cloudinary",
+      "Voice‑based assistant for product workflow management",
+      "Full product lifecycle: creation, editing, publishing, drafting, archiving",
+      "Customer‑facing marketplace for browsing artisan offerings",
+      "Artisan dashboard for product management and customer discovery",
+    ],
+    technicalHighlights: [
+      "Integrated Gemini API for natural‑language generation of product copy",
+      "Supabase backend provides PostgreSQL storage, authentication, and file hosting",
+      "Unified Flutter codebase targets mobile and web platforms",
+      "FastAPI provides performant REST endpoints for marketplace operations",
+    ],
+    // No screenshots available yet
+    // packageOrRepo: {
+    //   // Repositories are private; links omitted
+    // },
+  }
 ];

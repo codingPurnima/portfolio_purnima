@@ -122,7 +122,17 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           </p>
 
           {/* Screenshot Gallery — only rendered when screenshots are provided */}
-          {project.screenshots && project.screenshots.length > 0 && (
+                     {/* Screenshot Gallery — only rendered when screenshots are provided */}
+           {project.screenshots && project.screenshots.length > 0 ? (
+             <ProjectGallery
+               screenshots={project.screenshots}
+               projectTitle={project.title}
+             />
+           ) : (
+             <div className="h-48 bg-neutral-100 dark:bg-neutral-800 flex items-center justify-center text-sm text-neutral-500">
+               No screenshots available
+             </div>
+           )}
             <ProjectGallery
               screenshots={project.screenshots}
               projectTitle={project.title}

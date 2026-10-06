@@ -31,9 +31,10 @@ export const projects: Project[] = [
       frontendGithubUrl: "https://github.com/codingPurnima/Retro_Stack",
     },
     screenshots: [
-      { src: "/projects/retrostack/main.webp", alt: "RetroStack arcade gameplay showing blocks being stacked on the retro phone-inspired screen" },
-      { src: "/projects/retrostack/gameplay.webp", alt: "RetroStack physics tuning with dynamic block acceleration and difficulty progression" },
-      { src: "/projects/retrostack/menu.webp", alt: "RetroStack main menu with D-pad navigation, sound toggle, and local high-score display" },
+      { src: "/projects/retrostack/Start.jpeg", alt: "RetroStack Start screen" },
+      { src: "/projects/retrostack/Game.jpeg", alt: "RetroStack arcade gameplay showing blocks being stacked on the retro phone-inspired screen" },
+      { src: "/projects/retrostack/Menu.jpeg", alt: "RetroStack main menu with D-pad navigation, sound toggle, and local high-score display" },
+      { src: "/projects/retrostack/Pause.jpeg", alt: "RetroStack game pause overlay" },
     ],
   },
   {
@@ -67,9 +68,12 @@ export const projects: Project[] = [
       backendGithubUrl:"https://github.com/codingPurnima/temple_backend"
     },
     screenshots: [
-      { src: "/projects/mandiram/main.webp", alt: "Mandiram community events listing with registration status and capacity indicators" },
-      { src: "/projects/mandiram/events.webp", alt: "Mandiram automated waitlist workflow showing seat allocation when event capacity is reached" },
-      { src: "/projects/mandiram/admin.webp", alt: "Mandiram admin dashboard for organizers to manage events, members, and notifications" },
+      { src: "/projects/mandiram/Splash.jpeg", alt: "Mandiram splash screen" },
+      { src: "/projects/mandiram/Home.jpeg", alt: "Mandiram home screen" },
+      { src: "/projects/mandiram/Drawer.jpeg", alt: "Mandiram drawer showing all available options to user" },
+      { src: "/projects/mandiram/Content.jpeg", alt: "Mandiram content page" },
+      { src: "/projects/mandiram/Quote.jpeg", alt: "Mandiram shareable quote" },
+      { src: "/projects/mandiram/Admin.jpeg", alt: "Mandiram admin dashboard for organizers to manage events, members, and notifications" },
     ],
   },
   {
@@ -141,9 +145,13 @@ export const projects: Project[] = [
       backendGithubUrl: "https://github.com/codingPurnima/doc_appoint_backend"
     },
     screenshots: [
-      { src: "/projects/docappoint/main.webp", alt: "DocAppoint doctor schedule view showing slot-based availability and consultation timing" },
-      { src: "/projects/docappoint/slots.webp", alt: "DocAppoint slot conflict validation preventing double-booking of doctors across overlapping appointments" },
-      { src: "/projects/docappoint/booking.webp", alt: "DocAppoint patient token generation and appointment status tracking showing Booked, Cancelled, and Completed states" },
+      { src: "/projects/docappoint/Login.jpeg", alt: "DocAppoint common login window for all users" },
+      { src: "/projects/docappoint/SlotGeneration.jpeg", alt: "DocAppoint slot generation dialog with time and duration" },
+      { src: "/projects/docappoint/DoctorSlots.jpeg", alt: "DocAppoint slots status on doctor end" },
+      { src: "/projects/docappoint/DoctorProfile.jpeg", alt: "DocAppoint doctor profile with all booked, cancelled or completed appointments" },
+      // { src: "/projects/docappoint/AvailableSlots.jpeg", alt: "DocAppoint schedule view showing slot-based availability and consultation timing for patients" },
+      { src: "/projects/docappoint/Booking.jpeg", alt: "DocAppoint appointment booking on patient end" },
+      {src: "/projects/docappoint/PatientProfile.jpeg", alt: "DocAppoint patient profile with their booked, cancelled or completed appointments"}
     ],
   },
 ];

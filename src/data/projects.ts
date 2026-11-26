@@ -2,6 +2,80 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    id: "ai-artisan",
+    title: "AI Artisan Digital Business Manager & Discovery Platform",
+    tagline: "AI‑driven platform enabling traditional artisans to digitize catalogs, manage products, and reach customers.",
+    category: "Full-Stack Web & Mobile",
+    status: "Active",
+    stack: {
+      frontend: ["Flutter", "Flutter Web"],
+      backend: ["FastAPI (Python)"],
+      database: ["Supabase (PostgreSQL)"],
+      authOrTools: ["Gemini API", "Cloudinary AI image enhancement", "Supabase Auth"],
+    },
+    overview:
+      "A comprehensive digital solution that empowers artisans to create AI‑generated product descriptions, enhance images, and manage inventory via voice assistants, while offering a marketplace for customers to discover artisan products.",
+    implementedFeatures: [
+      "AI‑generated product descriptions and catalog content",
+      "AI‑powered image enhancement using Cloudinary",
+      "Voice‑based assistant for product workflow management",
+      "Full product lifecycle: creation, editing, publishing, drafting, archiving",
+      "Customer‑facing marketplace for browsing artisan offerings",
+      "Artisan dashboard for product management and customer discovery",
+    ],
+    technicalHighlights: [
+      "Integrated Gemini API for natural‑language generation of product copy",
+      "Supabase backend provides PostgreSQL storage, authentication, and file hosting",
+      "Unified Flutter codebase targets mobile and web platforms",
+      "FastAPI provides performant REST endpoints for marketplace operations",
+    ],
+    // No screenshots available yet
+    // packageOrRepo: {
+    //   // Repositories are private; links omitted
+    // },
+  },
+  {
+    id: "docappoint",
+    title: "DocAppoint",
+    tagline: "Doctor appointment scheduling engine with slot conflict validation and multi-backend iterations.",
+    category: "Mobile & Backend",
+    status: "Active",
+    stack: {
+      frontend: ["Flutter"],
+      backend: ["FastAPI (Python)", "Spring Boot (Java Migration)"],
+      database: ["PostgreSQL", "MySQL"],
+      authOrTools: ["Role-Based Access Control", "Collision Management"],
+    },
+    overview:
+      "A clinical appointment scheduling application built to coordinate patient bookings with physician availability, featuring strict slot collision prevention.",
+    implementedFeatures: [
+      "Role-based user experiences with dedicated workflows for doctors and patients",
+      "Real-time slot availability lookup and appointment scheduling",
+      "Strict booking conflict validation preventing double-booking of doctors or time overlaps",
+      "Self-service appointment cancellation and dynamic status tracking (Booked, Cancelled, Completed)",
+      "Sequential token generation for managing clinic consultation order",
+      "Complete backend migration and rework from Python (FastAPI) to Java (Spring Boot)",
+    ],
+    technicalHighlights: [
+      "Structured transaction-level booking logic to ensure atomic slot reservation without race conditions",
+      "Migrated backend service from FastAPI to enterprise Spring Boot architecture while preserving Flutter client contract compatibility",
+      "Designed schemas across PostgreSQL and MySQL for optimal query performance during doctor slot lookups",
+    ],
+    packageOrRepo: {
+      frontendGithubUrl: "https://github.com/codingPurnima/doc_appoint_frontend",
+      backendGithubUrl: "https://github.com/codingPurnima/doc_appoint_backend"
+    },
+    screenshots: [
+      { src: "/projects/docappoint/Login.jpeg", alt: "DocAppoint common login window for all users" },
+      { src: "/projects/docappoint/SlotGeneration.jpeg", alt: "DocAppoint slot generation dialog with time and duration" },
+      { src: "/projects/docappoint/DoctorSlots.jpeg", alt: "DocAppoint slots status on doctor end" },
+      { src: "/projects/docappoint/DoctorProfile.jpeg", alt: "DocAppoint doctor profile with all booked, cancelled or completed appointments" },
+      // { src: "/projects/docappoint/AvailableSlots.jpeg", alt: "DocAppoint schedule view showing slot-based availability and consultation timing for patients" },
+      { src: "/projects/docappoint/Booking.jpeg", alt: "DocAppoint appointment booking on patient end" },
+      {src: "/projects/docappoint/PatientProfile.jpeg", alt: "DocAppoint patient profile with their booked, cancelled or completed appointments"}
+    ],
+  },
+  {
     id: "retrostack",
     title: "RetroStack",
     tagline: "Retro phone-inspired box stacking mobile game with custom physics and difficulty tuning.",
@@ -113,78 +187,4 @@ export const projects: Project[] = [
       { src: "/projects/smart-hostel-attendance/dashboard.webp", alt: "Smart Hostel Attendance warden web portal showing daily attendance audit log and leave request management" },
     ],
   },
-  {
-    id: "docappoint",
-    title: "DocAppoint",
-    tagline: "Doctor appointment scheduling engine with slot conflict validation and multi-backend iterations.",
-    category: "Mobile & Backend",
-    status: "Active",
-    stack: {
-      frontend: ["Flutter"],
-      backend: ["FastAPI (Python)", "Spring Boot (Java Migration)"],
-      database: ["PostgreSQL", "MySQL"],
-      authOrTools: ["Role-Based Access Control", "Collision Management"],
-    },
-    overview:
-      "A clinical appointment scheduling application built to coordinate patient bookings with physician availability, featuring strict slot collision prevention.",
-    implementedFeatures: [
-      "Role-based user experiences with dedicated workflows for doctors and patients",
-      "Real-time slot availability lookup and appointment scheduling",
-      "Strict booking conflict validation preventing double-booking of doctors or time overlaps",
-      "Self-service appointment cancellation and dynamic status tracking (Booked, Cancelled, Completed)",
-      "Sequential token generation for managing clinic consultation order",
-      "Complete backend migration and rework from Python (FastAPI) to Java (Spring Boot)",
-    ],
-    technicalHighlights: [
-      "Structured transaction-level booking logic to ensure atomic slot reservation without race conditions",
-      "Migrated backend service from FastAPI to enterprise Spring Boot architecture while preserving Flutter client contract compatibility",
-      "Designed schemas across PostgreSQL and MySQL for optimal query performance during doctor slot lookups",
-    ],
-    packageOrRepo: {
-      frontendGithubUrl: "https://github.com/codingPurnima/doc_appoint_frontend",
-      backendGithubUrl: "https://github.com/codingPurnima/doc_appoint_backend"
-    },
-    screenshots: [
-      { src: "/projects/docappoint/Login.jpeg", alt: "DocAppoint common login window for all users" },
-      { src: "/projects/docappoint/SlotGeneration.jpeg", alt: "DocAppoint slot generation dialog with time and duration" },
-      { src: "/projects/docappoint/DoctorSlots.jpeg", alt: "DocAppoint slots status on doctor end" },
-      { src: "/projects/docappoint/DoctorProfile.jpeg", alt: "DocAppoint doctor profile with all booked, cancelled or completed appointments" },
-      // { src: "/projects/docappoint/AvailableSlots.jpeg", alt: "DocAppoint schedule view showing slot-based availability and consultation timing for patients" },
-      { src: "/projects/docappoint/Booking.jpeg", alt: "DocAppoint appointment booking on patient end" },
-      {src: "/projects/docappoint/PatientProfile.jpeg", alt: "DocAppoint patient profile with their booked, cancelled or completed appointments"}
-    ],
-  },
-  {
-    id: "ai-artisan",
-    title: "AI Artisan Digital Business Manager & Discovery Platform",
-    tagline: "AI‑driven platform enabling traditional artisans to digitize catalogs, manage products, and reach customers.",
-    category: "Full-Stack Web & Mobile",
-    status: "Active",
-    stack: {
-      frontend: ["Flutter", "Flutter Web"],
-      backend: ["FastAPI (Python)"],
-      database: ["Supabase (PostgreSQL)"],
-      authOrTools: ["Gemini API", "Cloudinary AI image enhancement", "Supabase Auth"],
-    },
-    overview:
-      "A comprehensive digital solution that empowers artisans to create AI‑generated product descriptions, enhance images, and manage inventory via voice assistants, while offering a marketplace for customers to discover artisan products.",
-    implementedFeatures: [
-      "AI‑generated product descriptions and catalog content",
-      "AI‑powered image enhancement using Cloudinary",
-      "Voice‑based assistant for product workflow management",
-      "Full product lifecycle: creation, editing, publishing, drafting, archiving",
-      "Customer‑facing marketplace for browsing artisan offerings",
-      "Artisan dashboard for product management and customer discovery",
-    ],
-    technicalHighlights: [
-      "Integrated Gemini API for natural‑language generation of product copy",
-      "Supabase backend provides PostgreSQL storage, authentication, and file hosting",
-      "Unified Flutter codebase targets mobile and web platforms",
-      "FastAPI provides performant REST endpoints for marketplace operations",
-    ],
-    // No screenshots available yet
-    // packageOrRepo: {
-    //   // Repositories are private; links omitted
-    // },
-  }
 ];
